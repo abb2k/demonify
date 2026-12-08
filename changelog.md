@@ -1,5 +1,5 @@
 # 1.0.8
-- updated for geode V6 beta 2!
+- updated for geode V6!
 
 # 1.0.7
 - updated for geode V5!
